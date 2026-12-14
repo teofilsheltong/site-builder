@@ -1,0 +1,55 @@
+
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: #f4f4f9;
+    font-family: sans-serif;
+}
+
+    /* THE ONLY CSS YOU NEED FOR YOUR BOX */
+#myBox {
+
+  position: absolute;       /* Allows free movement anywhere on screen */
+  
+  left: 100px;              /* Starting X position */
+  top: 100px;               /* Starting Y position */
+  width: 150px;             /* Box width */
+  height: 150px;            /* Box height */
+  background-color: #3b82f6;/* Blue color */
+  border: 2px solid #1d4ed8;
+  border-radius: 8px;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: grab;
+  user-select: none;        /* Prevents highlighting text while dragging */
+}
+
+#myBox:active {
+  cursor: grabbing;
+}
+
+
+.controls {
+  width: 500px;
+  padding: 10px;
+  background: #9b33;
+}
+.sidebar {
+  width: 500px;
+  padding: 20px;
+  background: #222;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+#canvas {
+  width: 500px;
+  flex: 1;
+  padding: 40px;
+  background: #f0f4f8;
+}
+
